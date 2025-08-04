@@ -1,0 +1,9 @@
+﻿@page "/hello-world"
+
+<h3>HelloWorld</h3>
+<InputText @bind="name" placeholder="Enter your name" />
+<p>Hello, @name!</p>
+
+@code {
+    private string name = "";
+}
